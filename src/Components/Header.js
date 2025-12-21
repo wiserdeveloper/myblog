@@ -33,7 +33,7 @@ const Header = () => {
                 <Link to="/">Home</Link>
               </li>
               <li onClick={() => setIsNavOpen(false)}>
-                <Link to="/about">About</Link>
+                <Link to="/about">About Me</Link>
               </li>
             </ul>
           </div>

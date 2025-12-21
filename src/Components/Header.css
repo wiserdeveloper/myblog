@@ -24,6 +24,10 @@
     margin: 0;
     padding: 0;
 }
+
+.nav-links li {
+    margin: 10px;
+}
   
 .nav-links a {
     color: #008000;
@@ -37,7 +41,7 @@
     font-size: 1.8rem;
     background: none;
     border: none;
-    color: white;
+    color: #008000;
     cursor: pointer;
 }
 
