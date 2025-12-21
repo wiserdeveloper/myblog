@@ -1,0 +1,41 @@
+body {
+    background-color: black;
+    color: #008000;
+    font-family: monospace;
+  }
+  
+  /* Container */
+  .home-container {
+    text-align: center;
+    margin-top: 4rem;
+  }
+  
+  /* Typing effect */
+  .typing {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid #008000; /* caret */
+    width: 0;
+    animation:
+      typing 2.5s steps(11, end) forwards,
+      blink 0.8s step-end infinite;
+  }
+  
+  /* Typing animation */
+  @keyframes typing {
+    from {
+      width: 0;
+    }
+    to {
+      width: 11ch; /* number of characters */
+    }
+  }
+  
+  /* Blinking cursor */
+  @keyframes blink {
+    50% {
+      border-color: transparent;
+    }
+  }
+  

@@ -1,0 +1,87 @@
+/* Base styles */
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    color: #008000;
+    position: relative;
+    z-index: 10;
+}
+  
+.brand-name {
+    color: #008000;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+  
+/* Nav links */
+.nav-links ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+  
+.nav-links a {
+    color: #008000;
+    text-decoration: none;
+    font-size: large;
+}
+  
+/* Hamburger button */
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.nav-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.95);
+    z-index: 5;
+    animation: fadeIn 0/25s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.nav-links {
+    z-index: 10;
+}
+  
+/* Mobile styles */
+@media (max-width: 768px) {
+    .hamburger {
+      display: block;
+    }
+  
+    .nav-links {
+        position: absolute;
+        top: 64px;
+        right: 0;
+        width: 100%;
+        display: none;
+        flex-direction: column;
+    }
+  
+    .nav-links.nav-open {
+      display: block;
+    }
+  
+    .nav-links ul {
+      flex-direction: column;
+      text-align: center;
+      gap: 1rem;
+      padding: 1rem 0;
+    }
+}
+  
