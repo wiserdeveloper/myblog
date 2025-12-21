@@ -14,3 +14,8 @@ body {
   max-width: 900px;
   margin: 0 auto;
 }
+
+.ascii-alien {
+    margin-top: 2rem;
+    margin-bottom: 5rem;
+}
