@@ -8,6 +8,10 @@ function Home() {
       <p>
         Welcome to my blog. This is where I will update on my tech advancements and projects.
       </p>
+      <div className='hp-blog-container'>
+        <p>Check out my first blog</p>
+        <p>My Homelab Build</p>
+      </div>
     </div>
   );
 }

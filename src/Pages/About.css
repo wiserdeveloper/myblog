@@ -19,3 +19,14 @@ body {
     margin-top: 2rem;
     margin-bottom: 5rem;
 }
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .about-container {
+        padding: 20px;
+    }
+
+    .ascii-alien img {
+        width: 70%;
+    }
+}

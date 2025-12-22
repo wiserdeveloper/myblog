@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+    color: #008000;
+    font-family: monospace;
+}
+  
+  /* Container */
+.particle-container {
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.summary {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.info {
+    margin-top: 2rem;
+    font-size: medium;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .particle-container {
+        padding: 20px;
+    }
+}

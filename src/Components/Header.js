@@ -35,6 +35,12 @@ const Header = () => {
               <li onClick={() => setIsNavOpen(false)}>
                 <Link to="/about">About Me</Link>
               </li>
+              <li onClick={() => setIsNavOpen(false)}>
+                <Link to="/projects">Projects</Link>
+              </li>
+              <li onClick={() => setIsNavOpen(false)}>
+                <Link to="https://github.com/wiserdeveloper">Github</Link>
+              </li>
             </ul>
           </div>
         </nav>

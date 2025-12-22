@@ -1,0 +1,23 @@
+body {
+    background-color: black;
+    color: #008000;
+    font-family: monospace;
+}
+  
+  /* Container */
+.projects-container {
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.projects-container ul {
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+.projects-container li {
+    font-size: large;
+    padding: 0 0 20px 0;
+}
+  
+  
