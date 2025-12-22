@@ -11,6 +11,32 @@ body {
     font-size: large;
 }
 
+.homelab-container p {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Date entry */
+.date-entry {
+    width: 70%;
+    border: #008000 2px solid;
+    border-radius: 5px;
+    text-align: left;
+    padding: 10px;
+    margin: 3rem auto 0;
+    font-size: large;
+}
+
+
+.date-entry ul {
+    list-style-position: inside;
+    padding-left: 0;
+    margin-left: 0;
+    text-align: left;
+    display: inline-block;
+}
+
 /* Mobile Responsiveness */
 @media (max-width: 768px) {
     .homelab-container {
